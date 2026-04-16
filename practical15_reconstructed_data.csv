@@ -1,0 +1,13 @@
+Region,Height,Rainfall,Hill_Name,Difficulty
+North,1450,210,Hilltop,High
+South,980,175,Green Valley,Medium
+East,1230,190,Blue Ridge,High
+West,870,160,Sunset Peak,Low
+North,1325,205,Rocky Point,High
+South,760,145,Maple Hill,Low
+East,1115,182,Silver Cliff,Medium
+West,940,168,Pine Crest,Medium
+Central,1505,220,Eagle Mount,High
+Central,890,158,Lake View,Low
+North,1180,185,Misty Ridge,Medium
+South,1010,175,Cloud Rest,Medium
